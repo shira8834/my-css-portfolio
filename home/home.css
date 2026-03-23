@@ -1,0 +1,464 @@
+* {
+    box-sizing: border-box;
+    margin: 0%;
+   
+}
+
+:root {
+    --pink: #0097b2;
+    --bz: #D5D3C9;
+    --gr: #E9E5DD;
+}
+
+body {
+    background-color: var(--gr);
+    min-height: 100vh;
+    max-width: 100vw;
+}
+
+all {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-height: 100vh;
+}
+
+.a {
+    margin-top: 0%;
+    background-color: #0097b2;
+    height: 10vh;
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-around;
+    gap: 25vw;
+    z-index: 5;
+
+}
+
+.tafrit {
+    display: flex;
+    flex-direction: row-reverse;
+    font-family: Aharoni;
+    width: 100%;
+    margin-left: 5vw;
+}
+
+.t {
+    box-sizing: border-box;
+    width: 7vw;
+    display: grid;
+    place-content: center;
+    font-size: 1.8vw;
+}
+
+a {
+
+    text-decoration: none;
+    color: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.t1 {
+  
+    font-size: 2vw;
+    border-top: solid #Ff5757 5px;
+    background-color:#Ff5757;
+}
+
+.t2:hover {
+    border-top: solid #0cc0df 5px;
+    background-color: var(--pink);
+    font-size: 2vw;
+}
+
+.t3:hover {
+    background-color: var(--pink);
+    border-top: solid #7ed957 5px;
+    font-size: 2vw;
+}
+
+.t4:hover{
+    border-top: solid #ffbd59 5px;
+    
+    background-color: var(--pink);
+    font-size: 2vw;
+}
+
+.logo {
+    background-image: url(img/logo.png);
+    width: 20vw;
+    background-repeat: no-repeat;
+    background-size: 7vw 10vh;
+    margin: 0%;
+}
+
+.b {
+    height: 90vh;
+    background-image: url(./img/reka.gif);
+    background-repeat: no-repeat;
+    background-size: 100vw 90vh;
+}
+
+.c {
+    height: 13vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--pink);
+}
+
+.text-center {
+    transition: all 2s 0.1s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    /*animation-name: animate2_example;
+    animation-duration: 10s;
+    animation-iteration-count: 15;*/
+    
+
+}
+
+.imgmishpat {
+    height: 90%;
+    width: 40%;
+}
+
+.d {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.dd {
+
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.ddd {
+    display: grid;
+    place-content: center;
+
+    width: 20vw;    
+    height: 40vh;
+    background-color: var(--pink);
+    border-radius: 30px;
+    background-size: 20vw 40vh;
+    background-repeat: no-repeat;
+    box-shadow: 0px 0px 10px;
+}
+
+.black {
+   display: grid;
+   place-content: center;
+    border-radius: 30px;
+         color: #ffffff00; 
+           font-size: xx-large;
+    font-family: 'Courier New', Courier, monospace;
+  
+}
+.ddd:hover .text{
+    color: white;
+    text-shadow:0px 0px 10px white;
+
+}
+.ddd:hover .black { 
+     background-color: rgba(0, 0, 0, 0.694);
+    width: 20vw;
+    height: 40vh;
+    border-radius: 30px;
+    transition: 2s 0.1s;  
+
+}
+.gifmove{
+background-image: url(./img/גיפיםלהורדה.png);
+background-repeat: no-repeat;
+   width: 20vw;
+   height: 20vh;
+   background-size: 100%;
+   position:absolute;
+   left: 4vw;
+top: 20%;
+animation: gifmove 2s infinite;
+}
+@keyframes gifmove{
+    0%{
+       background-size: 100%;
+    }
+  
+    50%{
+        width: 23vw;
+        background-size: 100%;
+    }
+    100%{
+        background-size: 100%;
+    }
+}
+.pictcher1 {
+
+    background-color: #7ed957;
+    background-image: url(img/תמונה1.png);
+}
+
+.pictcher2 {
+    background-color: #0cc0df;
+    background-image: url(img/תמונה2.png);
+
+}
+
+.pictcher3 {
+    background-color: #ffbd59;
+    background-image: url(img/תמונה3.png);
+}
+
+.pictcher4 {
+    background-color: #Ff5757;
+    background-image: url(img/תמונה4.png);
+
+}
+
+.e {
+    height: 35vh;
+    background-color: #Ff5757;
+    text-align: center;
+
+}
+
+h1:hover {
+    display: none;
+
+}
+
+.raunds {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10%;
+
+
+}
+
+.raund {
+    margin-top: 5%;
+    background-color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.cituv {
+    font-size: 2vw;
+    margin-top: 3%;
+    font-family: Noot;
+    color: white;
+}
+
+.ii {
+    margin-top: 20%;
+    color: #Ff5757;
+    font-size: xx-large;
+}
+
+@media only screen and (max-width:768px) {
+    /* .tafrit {
+        display: none;
+        flex-direction: row-reverse;
+        gap: 5%;
+        position: absolute;
+
+    }
+
+    .pasim {
+        margin-top: 2%;
+        color: #ffffff;
+        font-size: xx-large;
+        position: relative;
+
+    }
+
+    .pasim:hover .tafrit {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background-color: rgba(255, 255, 255, 0.493);
+        height: 30vh;
+        width: 15vw;
+        border-radius: 30px;
+
+    }
+
+    .t {
+        font-size: large;
+        width: 15vw;
+    } */
+   
+.tafrit {
+    display: flex;
+    flex-direction: row-reverse;
+    font-family: Aharoni;
+    width: 100%;
+    margin-left: 5vw;
+}
+
+.t {
+    box-sizing: border-box;
+    width: 10vw;
+    display: grid;
+    place-content: center;
+    font-size: medium;
+}
+
+.t:hover {
+
+    font-size: X-large;
+    width: 10vw;
+}
+
+
+
+.logo {
+    background-image: url(img/logo.png);
+    width: 40vw;
+    background-repeat: no-repeat;
+    background-size: 15vw 10vh;
+}
+    .a {
+        margin-top: 0%;
+        background-color: #0097b2;
+        height: 10vh;
+        position: sticky;
+        top: 0;
+        display: flex;
+        justify-content: space-around;
+        gap: 6vw;
+    
+    }
+    .dd {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .ddd {
+        display: grid;
+        place-content: center;
+
+        width: 50vw;
+        height: 50vw;
+        background-color: var(--pink);
+        border-radius: 30px;
+        background-size: 50vw 50vw;
+        background-repeat: no-repeat;
+    }
+
+    .ddd:hover .black {
+        background-color: rgba(0, 0, 0, 0.363);
+        width: 50vw;
+        height: 50vw;
+        border-radius: 30px;
+
+    }
+
+    .imgmishpat {
+        height: 90%;
+        width: 90%;
+    }
+    .gifmove{
+        background-image: url(./img/גיפיםלהורדה.png);
+           width: 55vw;
+           height: 20vh;
+           background-size: 100%;
+           position:relative;
+           left: 4vw;
+        top: 20%;
+        animation: gifmove 2s infinite;
+        }
+        @keyframes gifmove{
+            0%{
+               background-size: 100%;
+            }
+          
+            50%{
+                width: 35vw;
+                background-size: 100%;
+            }
+            100%{
+                background-size: 100%;
+            }
+        }
+    .b {
+        height: 80vh;
+        background-image: url(./img/reka.gif);
+        background-repeat: no-repeat;
+        background-size: 100vw 90vh;
+    }
+
+    .e {
+        height: 25vh;
+    }
+
+}
+
+@media only screen and (max-width:480px) {
+    .tafrit {
+        display: flex;
+        flex-direction: row-reverse;
+        font-family: Aharoni;
+        width: 100%;
+        margin-left: 5vw;
+        gap: 3vw;
+    }
+
+    .t {
+        box-sizing: border-box;
+        display: grid;
+        place-content: center;
+        font-size: medium;
+    }
+
+    .logo {
+        background-image: url(img/logo.png);
+        width: 50vw;
+        background-repeat: no-repeat;
+        background-size: 15vw 10vh;
+    }
+
+    .a {
+        margin-top: 0%;
+        background-color: #0097b2;
+        height: 10vh;
+        position: sticky;
+        top: 0;
+        display: flex;
+        justify-content: space-around;
+        gap: 0vw;
+
+    }
+    .raund {
+        margin-top: 5%;
+        background-color: white;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+    }
+    .ii {
+        margin-top: 20%;
+        color: #Ff5757;
+        font-size: larger;
+    }
+    .cituv {
+        font-size: 2.5vw;
+        margin-top: 3%;
+        font-family: Noot;
+        color: white;
+    }
+}

@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "פרויקט",
+			"path": ".."
+		},
+		{
+			"name": "fontawesome-free-6.4.2-web",
+			"path": "K:/שושן/html_css/09.05_css_fa/fontawesome-free-6.4.2-web"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "פרויקט"
+	}
+}

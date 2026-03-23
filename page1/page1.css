@@ -1,0 +1,705 @@
+* {
+    box-sizing: border-box;
+    margin: 0%;
+}
+
+:root {
+    --pink: #0097B2;
+    --bz: #D5D3C9;
+    --gr: #E9E5DD;
+}
+ 
+body {
+    background-color: var(--gr);
+    min-height: 100vh;
+}
+
+all {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-height: 100vh;
+}
+.a {
+    margin-top: 0%;
+    background-color: #0097b2;
+    height: 10vh;
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-around;
+    gap: 25vw;
+    z-index: 5;
+
+}
+
+.tafrit {
+    display: flex;
+    flex-direction: row-reverse;
+    font-family: Aharoni;
+    width: 100%;
+    margin-left: 5vw;
+}
+
+.t {
+    box-sizing: border-box;
+    width: 7vw;
+    display: grid;
+    place-content: center;
+    font-size: 1.8vw;
+}
+
+a {
+
+    text-decoration: none;
+    color: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.t1:hover {
+  
+    font-size: 2vw;
+    border-top: solid #Ff5757 5px;
+    background-color: var(--pink);
+}
+
+.t2:hover {
+    border-top: solid #0cc0df 5px;
+ 
+    font-size: 2vw;
+}
+
+.t3:hover {
+    background-color: var(--pink);
+    border-top: solid #7ed957 5px;
+    font-size: 2vw;
+}
+
+.t4:hover{
+    border-top: solid #ffbd59 5px;
+    
+    background-color: var(--pink);
+    font-size: 2vw;
+}
+
+.logo {
+    background-image: url(img/logo.png);
+    width: 20vw;
+    background-repeat: no-repeat;
+    background-size: 7vw 10vh;
+    margin: 0%;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+.main {
+    margin-top: 7vh;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.snuppy {
+    margin-bottom: 5vh;
+    font-family: noot;
+    font-size: 50px;
+    
+}
+/* .move{
+   font-size: xx-large;
+    color:#Ff5757;
+    position: absolute;
+    top: 18vh;
+    right: 40vw;
+} */
+
+.shura {
+
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.p {
+    display: grid;
+    place-content: center; 
+padding: 2%;
+    width: 20vw;
+    height: 30vh;
+    background-color: var(--gr);
+    background-size: 20vw 30vh;
+    background-repeat: no-repeat;
+
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease-in-out;
+}
+
+.p:hover {
+    position: relative;
+    left: -5px;
+    top: -5px;
+    box-shadow: 0 0 15px  rgb(0, 0, 0);
+    transform: translate(-5px, -5px); 
+}
+.horada{
+    background-image: url(afala.png); 
+ background-size: 30px;
+    height: 30px;
+    width: 30px;
+    opacity: 0.7;
+}
+.p:hover .horada{
+    opacity: 0.3;
+    background-image: url(afala2.png); 
+
+}
+/* 1*/
+.p1 {
+    background-image: url(./img/p1.png);
+}
+
+.p1:hover {
+    background-image: url(./img/p1.gif);
+}
+
+.p2 {
+    background-image: url(./img/p2.png);
+}
+
+.p2:hover {
+    background-image: url(./img/p2.gif);
+}
+
+.p3 {
+    background-image: url(./img/p3.png);
+}
+
+.p3:hover {
+    background-image: url(./img/p3.gif);
+}
+
+.p4 {
+    background-image: url(./img/p4.png);
+}
+
+.p4:hover {
+    background-image: url(./img/p4.gif);
+}
+
+.p5 {
+    background-image: url(./img/p5.png);
+}
+
+.p5:hover {
+    background-image: url(./img/p5.gif);
+}
+
+.p6 {
+    background-image: url(./img/p6.png);
+}
+
+.p6:hover {
+    background-image: url(./img/p6.gif);
+}
+
+.p7 {
+    background-image: url(./img/p7.png);
+}
+
+.p7:hover {
+    background-image: url(./img/p7.gif);
+}
+
+.p8 {
+    background-image: url(./img/p8.png);
+}
+
+.p8:hover {
+    background-image: url(./img/p8.gif);
+}
+
+.p9 {
+    background-image: url(./img/p9.png);
+}
+
+.p9:hover {
+    background-image: url(./img/p9.gif);
+}
+
+.p10 {
+    background-image: url(./img/p10.png);
+}
+
+.p10:hover {
+    background-image: url(./img/p10.gif);
+}
+
+.p11 {
+    background-image: url(./img/p11.png);
+}
+
+.p11:hover {
+    background-image: url(./img/p11.gif);
+}
+
+.p12 {
+    background-image: url(./img/p12.png);
+}
+
+.p12:hover {
+    background-image: url(./img/p12.gif);
+}
+/* 2*/
+    .pic13 {
+        background-image: url(./אוכל/p13.png);
+    
+    }
+    
+    .pic13:hover {
+        background-image: url(./אוכל/p13.gif);
+    }
+    
+    .pic14 {
+        background-image: url(./אוכל/pic14.png);
+    
+    }
+    
+    .pic14:hover {
+        background-image: url(./אוכל/p14.gif);
+    }
+    
+    .pic15 {
+        background-image: url(./אוכל/pic15.png);
+    
+    }
+    
+    .pic15:hover {
+        background-image: url(./אוכל/p15.gif);
+    }
+    
+    .pic16 {
+        background-image: url(./אוכל/pic16.png);
+    
+    }
+    
+    .pic16:hover {
+        background-image: url(./אוכל/p16.gif);
+    }
+    
+    .pic17 {
+        background-image: url(./אוכל/pic17.png);
+    
+    }
+    
+    .pic17:hover {
+        background-image: url(./אוכל/p17.gif);
+        background-color: black;
+    }
+    
+    .pic18 {
+        background-image: url(./אוכל/pic18.png);
+    
+    }
+    
+    .pic18:hover {
+        background-image: url(./אוכל/p18.gif);
+    }
+    
+    .pic19 {
+        background-image: url(./אוכל/pic19.png);
+    
+    }
+    
+    .pic19:hover {
+        background-image: url(./אוכל/p19.gif);
+    }
+    
+    .pic20 {
+        background-image: url(./אוכל/pic20.png);
+    
+    }
+    
+    .pic20:hover {
+        background-image: url(./אוכל/p20.gif);
+    }
+    
+    .pic21 {
+        background-image: url(./אוכל/pic21.png);
+    
+    }
+    
+    .pic21:hover {
+        background-image: url(./אוכל/p21.gif);
+    }
+    
+    .pic22 {
+        background-image: url(./אוכל/pic22.png);
+    
+    }
+    
+    .pic22:hover {
+        background-image: url(./אוכל/p22.gif);
+    }
+    
+    .pic23 {
+        background-image: url(./אוכל/pic23.png);
+    }
+    
+    .pic23:hover {
+        background-image: url(./אוכל/p23.gif);
+    
+    }
+    
+    .pic24 {
+        background-image: url(./אוכל/pic24.png);
+    }
+    
+    .pic24:hover {
+        background-image: url(./אוכל/p24.gif);
+    
+    }
+    
+.pic25 {
+    background-image: url(./סתמי/pic25.png);
+
+}
+
+.pic25:hover {
+    background-image: url(./סתמי/p25.gif);
+}
+
+.pic26 {
+    background-image: url(./סתמי/pic26.png);
+
+}
+
+.pic26:hover {
+    background-image: url(./סתמי/p26.gif);
+}
+
+.pic27 {
+    background-image: url(./סתמי/pic27.png);
+
+}
+
+.pic27:hover {
+    background-image: url(./סתמי/p27.gif);
+}
+
+.pic28 {
+    background-image: url(./סתמי/pic28.png);
+
+}
+
+.pic28:hover {
+    background-image: url(./סתמי/p28.gif);
+}
+
+.pic29 {
+    background-image: url(./סתמי/pic29.png);
+
+}
+
+.pic29:hover {
+    background-image: url(./סתמי/p29.gif);
+    background-color: black;
+}
+
+.pic30 {
+    background-image: url(./סתמי/pic30.png);
+
+}
+
+.pic30:hover {
+    background-image: url(./סתמי/p30.gif);
+}
+
+.pic31 {
+    background-image: url(./סתמי/pic31.png);
+
+}
+
+.pic31:hover {
+    background-image: url(./סתמי/p31.gif);
+}
+
+.pic32 {
+    background-image: url(./סתמי/pic32.png);
+
+}
+
+.pic32:hover {
+    background-image: url(./סתמי/p32.gif);
+}
+
+.pic33 {
+    background-image: url(./סתמי/pic33.png);
+
+}
+
+.pic33:hover {
+    background-image: url(./סתמי/p33.gif);
+}
+
+.pic34 {
+    background-image: url(./סתמי/pic34.png);
+
+}
+
+.pic34:hover {
+    background-image: url(./סתמי/p34.gif);
+}
+
+.pic35 {
+    background-image: url(./סתמי/pic35.png);
+}
+
+.pic35:hover {
+    background-image: url(./סתמי/p35.gif);
+
+}
+
+.pic36 {
+    background-image: url(./סתמי/pic36.png);
+}
+
+.pic36:hover {
+    background-image: url(./סתמי/p36.gif);
+
+}
+/* 4 */
+
+.pic37 {
+    background-image: url(./מיניונים/pic37.png);
+}
+
+.pic37:hover {
+    background-image: url(./מיניונים/p37.gif);
+
+}
+
+.pic38 {
+background-image: url(./מיניונים/pic38.png);
+
+}
+
+.pic38:hover {
+background-image: url(./מיניונים/p38.gif);
+background-color: black;
+}
+
+.pic39 {
+background-image: url(./מיניונים/pic39.png);
+
+}
+
+.pic39:hover {
+background-image: url(./מיניונים/p39.gif);
+background-color: black;
+}
+
+.pic40 {
+    background-image: url(./מיניונים/pic40.png);
+
+}
+
+.pic40:hover {
+background-image: url(./מיניונים/p40.gif);
+}
+
+.pic41 {
+background-image: url(./מיניונים/pic41.png);
+
+}
+
+.pic41:hover {
+background-image: url(./מיניונים/p41.gif);
+}
+
+.pic42 {
+background-image: url(./מיניונים/pic42.png);
+
+}
+
+.pic42:hover {
+background-image: url(./מיניונים/p42.gif);
+
+}
+
+.pic43{
+background-image: url(./מיניונים/pic43.png);
+
+}
+
+.pic43:hover {
+background-image: url(./מיניונים/p43.gif);
+}
+
+.pic44 {
+background-image: url(./מיניונים/pic44.png);
+
+}
+
+.pic44:hover {
+background-image: url(./מיניונים/p44.gif);
+}
+
+.pic45 {
+background-image: url(./מיניונים/pic45.png);
+
+}
+
+.pic45:hover {
+background-image: url(./מיניונים/p45.gif);
+}
+
+.pic46 {
+background-image: url(./מיניונים/pic46.png);
+
+}
+
+.pic46:hover {
+background-image: url(./מיניונים/p46.gif);
+}
+
+.pic47 {
+background-image: url(./מיניונים/pic47.png);
+
+}
+
+.pic47:hover {
+background-image: url(./מיניונים/p47.gif);
+}
+
+
+.pic48{
+background-image: url(./מיניונים/pic49.png);
+}
+
+.pic48:hover {
+background-image: url(./מיניונים/p49.gif);
+
+}
+/*footer{
+    height: 25vh;
+    background-color: rgb(99, 99, 99);
+    margin-top: 20px;
+}*/
+
+@media only screen and (max-width:768px) {
+     
+.tafrit {
+    display: flex;
+    flex-direction: row-reverse;
+    font-family: Aharoni;
+    width: 100%;
+    margin-left: 5vw;
+}
+
+.t {
+    box-sizing: border-box;
+    width: 10vw;
+    display: grid;
+    place-content: center;
+    font-size: medium;
+}
+
+.t:hover {
+
+    font-size: X-large;
+    width: 10vw;
+}
+
+
+
+.logo {
+    background-image: url(img/logo.png);
+    width: 40vw;
+    background-repeat: no-repeat;
+    background-size: 15vw 10vh;
+}
+    .a {
+        margin-top: 0%;
+        background-color: #0097b2;
+        height: 10vh;
+       
+        display: flex;
+        justify-content: space-around;
+        gap: 6vw;
+    
+    }
+    body {
+        background-color: var(--gr);
+        height: 100vh;
+    }
+
+    .p {
+        display: grid;
+        place-content: center;
+
+        width: 30vw;
+        height: 20vw;
+        background-color: var(--gr);
+        background-size: 30vw 20vw;
+        background-repeat: no-repeat;
+
+        box-shadow: 0px 0px 10px;
+    }
+
+    .main {
+        margin-top: 7vh;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        height: 100vh;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 30px;
+    }
+}
+
+@media only screen and (max-width:480px) {
+    #other{
+        font-size: 45px;
+    }
+    .tafrit {
+        display: flex;
+        flex-direction: row-reverse;
+        font-family: Aharoni;
+        width: 100%;
+        margin-left: 5vw;
+        gap: 3vw;
+    }
+
+    .t {
+        box-sizing: border-box;
+        display: grid;
+        place-content: center;
+        font-size: medium;
+    }
+
+    .logo {
+        background-image: url(img/logo.png);
+        width: 50vw;
+        background-repeat: no-repeat;
+        background-size: 15vw 10vh;
+    }
+
+    .a {
+        margin-top: 0%;
+        background-color: #0097b2;
+        height: 10vh;
+       
+        display: flex;
+        justify-content: space-around;
+        gap: 0vw;
+
+    }
+}
